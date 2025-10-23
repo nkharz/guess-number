@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GUESS THE NUMBER</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Margarine&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@100..900&family=Satisfy&family=Smooch+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <table>
+      <center>
+        <div class="game-container">
+          <h1 class="wew">GUESS THE NUMBER</h1>
+          <input id="num1" /><br /><br />
+          <button onclick="hi()">Check</button>
+          <h1 id="store">YOU ARE RIGHT OR WRONG</h1>
+          <p id="s">⭐SCORE:10</p>
+        </div>
+      </center>
+
+      <script>
+        var guessno = document.getElementById("num1"); //container name
+        var res = document.getElementById("store");
+        var score = document.getElementById("s");
+        var randomno = Math.floor(Math.random() * 10 + 1);
+        var entirescore = 10; //score
+        console.log("randomno" + randomno);
+        function hi() {
+          var enterno = Number(guessno.value);
+          if (isNaN(enterno) || enterno < 1 || enterno > 10) {
+            res.textContent = "err:THE NUMBER IS BETWEEN 1 AND 10";
+          } else if (randomno == enterno) {
+            res.textContent = "🎉CONGRATULATIONS YOU WON THE GAME🎉";
+            alert("you won");
+            console.log("your right");
+          } else {
+            entirescore = entirescore - 1;
+            score.textContent = "⭐SCORE:" + entirescore; //changing entirescore into current entirescore
+            res.textContent = "TRY AGAIN ";
+            console.log("your wrong");
+          }
+        }
+      </script>
+    </table>
+  </body>
+</html>

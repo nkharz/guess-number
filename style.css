@@ -1,0 +1,97 @@
+body {
+  font-family: "Margarine", sans-serif;
+  background-image: url(unnamed.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.game-container {
+  margin: 90px;
+  display: fixed;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 90%;
+  width: 350px;
+  text-align: center;
+}
+@media screen and (max-width: 600px) {
+  body {
+    background-position: center top;
+  }
+  .game-container {
+    width: 90%;
+    padding: 25px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .wew {
+    font-size: 1.6rem;
+    gap: 10px;
+  }
+
+  .wew span {
+    font-size: 2rem;
+  }
+
+  #s {
+    font-size: 1.5rem;
+  }
+}
+
+#store {
+  font-size: 1.4rem;
+  color: #3f2b96;
+  min-height: 2em;
+  font-weight: bold;
+}
+#s {
+  color: #ffc107;
+  font-size: 1.9rem;
+  font-weight: 900;
+}
+
+#num1 {
+  padding: 10px;
+  width: 80%;
+  max-width: 150px;
+  border: 3px solid #3f2b96;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  text-align: center;
+  transition: border-color 0.3s;
+  margin-bottom: 10px;
+}
+#num1:focus {
+  border-color: black;
+}
+
+button {
+  padding: 20px 25px;
+  background-color: #6a5acd;
+  color: white;
+  border-color: #6a5acd;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+button:hover {
+  background-color: #5544ad;
+}
+
+button:active {
+  transform: scale(0.98);
+}
